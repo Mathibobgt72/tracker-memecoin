@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #1E1E2E #0A0A0F;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #0A0A0F;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #1E1E2E;
+    border-radius: 3px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #2E2E3E;
+  }
+
+  body {
+    @apply bg-terminal-bg text-white font-sans antialiased;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  #root {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-terminal-surface border border-terminal-border rounded;
+  }
+
+  .panel-header {
+    @apply px-3 py-2 border-b border-terminal-border flex items-center justify-between;
+  }
+
+  .panel-title {
+    @apply text-xs font-semibold uppercase tracking-wider text-neon-cyan font-mono;
+  }
+
+  .btn-neon-green {
+    @apply bg-neon-green/10 border border-neon-green/50 text-neon-green px-3 py-1.5 rounded text-xs font-mono font-semibold
+           hover:bg-neon-green/20 transition-all active:scale-95;
+  }
+
+  .btn-neon-red {
+    @apply bg-neon-red/10 border border-neon-red/50 text-neon-red px-3 py-1.5 rounded text-xs font-mono font-semibold
+           hover:bg-neon-red/20 transition-all active:scale-95;
+  }
+
+  .btn-neon-cyan {
+    @apply bg-neon-cyan/10 border border-neon-cyan/50 text-neon-cyan px-3 py-1.5 rounded text-xs font-mono font-semibold
+           hover:bg-neon-cyan/20 transition-all active:scale-95;
+  }
+
+  .input-terminal {
+    @apply bg-terminal-bg border border-terminal-border rounded px-2 py-1.5 text-xs font-mono text-white
+           focus:outline-none focus:border-neon-cyan/50 placeholder:text-terminal-muted;
+  }
+
+  .badge-bullish {
+    @apply text-neon-green bg-neon-green/10 border border-neon-green/30 px-1.5 py-0.5 rounded text-[10px] font-mono;
+  }
+
+  .badge-bearish {
+    @apply text-neon-red bg-neon-red/10 border border-neon-red/30 px-1.5 py-0.5 rounded text-[10px] font-mono;
+  }
+
+  .badge-neutral {
+    @apply text-terminal-muted bg-terminal-border/50 border border-terminal-border px-1.5 py-0.5 rounded text-[10px] font-mono;
+  }
+}

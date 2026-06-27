@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+#game {
+  border: 3px solid #ffd700;
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.2);
+  display: block;
+  margin: 0 auto;
+  cursor: crosshair;
+}
+
+.hud {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 16px;
+}
+
+.stat {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+.label {
+  color: #888;
+  font-size: 0.8rem;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.controls {
+  margin-top: 14px;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+kbd {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin: 0 2px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.modal {
+  background: linear-gradient(145deg, #1a1a2e, #16213e);
+  border: 2px solid #ffd700;
+  border-radius: 16px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 0 0 60px rgba(255, 215, 0, 0.3);
+}
+
+.modal.death {
+  border-color: #ff3333;
+  box-shadow: 0 0 60px rgba(255, 50, 50, 0.4);
+}
+
+.modal.death h2 {
+  color: #ff5555;
+}
+
+.modal h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.modal p {
+  color: #ccc;
+  margin-bottom: 24px;
+}
+
+#restart-btn {
+  background: #ffd700;
+  color: #1a1a2e;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#restart-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
